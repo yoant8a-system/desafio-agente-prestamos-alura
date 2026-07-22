@@ -2,8 +2,9 @@
 .env
 *.env
 
-# Indice FAISS generado dinamicamente
+# Indice FAISS y Base de datos ChromaDB
 faiss_index/
+chroma_db/
 
 # Graficos e imagenes temporales generadas
 static/*.png
