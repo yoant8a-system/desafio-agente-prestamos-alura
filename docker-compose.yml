@@ -1,0 +1,30 @@
+version: '3.8'
+
+services:
+  rag_agent_app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: alura_rag_agent
+    restart: always
+    ports:
+      - "8501:8501"
+    env_file:
+      - .env
+    volumes:
+      - ./chroma_db:/app/chroma_db
+      - ./docs:/app/docs
+    environment:
+      - PYTHONUNBUFFERED=1
+
+  ollama:
+    image: ollama/ollama:latest
+    container_name: ollama_service
+    restart: always
+    ports:
+      - "11434:11434"
+    volumes:
+      - ollama_storage:/root/.ollama
+
+volumes:
+  ollama_storage:

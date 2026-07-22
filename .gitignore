@@ -1,0 +1,26 @@
+# entornoy claves privadas
+.env
+*.env
+
+# Indice FAISS generado dinamicamente
+faiss_index/
+
+# Graficos e imagenes temporales generadas
+static/*.png
+!static/.gitkeep
+
+# Cache de Python y entornos virtuales
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+
+# Archivos de sistema e IDEs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
