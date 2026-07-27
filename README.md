@@ -135,3 +135,6 @@ alura/
 - **Pregunta:** *"Calcula la cuota para un préstamo de 2000 soles a 12 cuotas con tasa de 18% y 5 días de atraso diario"*
 - **Herramienta Ejecutada:** `calcular_mora_y_cuota`
 - **Resultado Esperado:** Realiza el cálculo numérico determinista e informa que el interés total es S/ 360.00, el monto de deuda original es S/ 2,360.00, cada cuota corresponde a S/ 196.67, la penalidad acumulada por 5 días de atraso a S/ 2.00/día es de S/ 10.00 y el total a liquidar a la fecha asciende a S/ 2,370.00.
+
+![Mi imagen](cap1.png)
+![Mi imagen2](cap2.png)
